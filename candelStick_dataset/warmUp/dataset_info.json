@@ -1,0 +1,23 @@
+{
+    "total_images": 4800,
+    "dataset_split": {
+        "train": {
+            "total": 3000,
+            "doji": 1000,
+            "hammer_man": 1000,
+            "marubozu": 1000
+        },
+        "val": {
+            "total": 1500,
+            "doji": 500,
+            "hammer_man": 500,
+            "marubozu": 500
+        },
+        "test": {
+            "total": 300,
+            "doji": 100,
+            "hammer_man": 100,
+            "marubozu": 100
+        }
+    }
+}

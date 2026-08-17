@@ -1,0 +1,9 @@
+names:
+- doji
+- hammer
+- hanging_man
+- marubozu
+nc: 4
+path: c:\Users\BiaDigi.com\Desktop\Candlestick-Pattern-Recognition\candelStick_dataset
+train: train/images
+val: test/images
